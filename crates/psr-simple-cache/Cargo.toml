@@ -1,0 +1,13 @@
+[package]
+name = "psr-simple-cache"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Port of psr/simple-cache (PSR-16): CacheInterface and the two exception interfaces"
+
+[dependencies]
+php-value = { workspace = true }
+
+[lints]
+workspace = true
