@@ -1,1 +1,4 @@
 # rust file	package	upstream path	reference
+crates/psr-simple-cache/src/lib.rs	psr/simple-cache	src/CacheInterface.php	764e0b3939f5ca87cb904f570ef9be2d78a07865
+crates/psr-simple-cache/src/lib.rs	psr/simple-cache	src/CacheException.php	764e0b3939f5ca87cb904f570ef9be2d78a07865
+crates/psr-simple-cache/src/lib.rs	psr/simple-cache	src/InvalidArgumentException.php	764e0b3939f5ca87cb904f570ef9be2d78a07865
