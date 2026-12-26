@@ -1,13 +1,20 @@
 [package]
-name = "psr-simple-cache"
-version = "0.1.0"
+name = "php2rs-php-fig-simple-cache"
+# This crate's own version, then the version of psr/simple-cache it ports.
+version = "0.1.0+3.0.0"
 edition = "2024"
 license = "MIT"
+# Not published before the owner's decision.
 publish = false
-description = "Port of psr/simple-cache (PSR-16): CacheInterface and the two exception interfaces"
+description = "Port of psr/simple-cache to Rust, with the behaviour of the PHP package"
+repository = "https://github.com/php2rust/php-fig--simple-cache-rs"
+homepage = "https://www.php2rust.io/"
+readme = "README.md"
+keywords = ["php", "php2rust", "psr", "simple-cache"]
+include = ["/src", "/README.md", "/LICENSE*"]
 
 [dependencies]
-php-value = { workspace = true }
+php2rs-compatibility-tools = { workspace = true, features = ["value"] }
 
 [lints]
 workspace = true

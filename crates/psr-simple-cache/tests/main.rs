@@ -9,9 +9,9 @@ use std::error::Error;
 use std::fmt;
 use std::sync::{Mutex, MutexGuard};
 
-use php_value::Value;
-use php_value::date_interval::DateInterval;
-use psr_simple_cache::{CacheInterface, Throwable, Ttl};
+use php2rs_compatibility_tools::value::Value;
+use php2rs_compatibility_tools::value::date_interval::DateInterval;
+use php2rs_php_fig_simple_cache::{CacheInterface, Throwable, Ttl};
 
 /// A stored value and the TTL it was stored with.
 type Entry = (Value, Option<Ttl>);

@@ -21,6 +21,9 @@ documented scope.
 
 An unofficial Rust port of [psr/simple-cache](https://github.com/php-fig/simple-cache) 3.0.0. The upstream revision is pinned in `parity/packages.tsv`; the [crate README](crates/psr-simple-cache/README.md) lists its contract.
 
+The differences from PHP, with their reasons and tests, are in
+[docs/differences.md](docs/differences.md).
+
 ## Checks
 
 There is no hosted CI. Run every gate locally, from any directory:
