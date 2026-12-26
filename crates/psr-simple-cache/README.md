@@ -1,6 +1,6 @@
 # PSR-16 simple cache interface
 
-Private workspace crate: a port of `psr/simple-cache` 3.0.0 (`764e0b39`),
+A port of `psr/simple-cache` 3.0.0 (`764e0b39`),
 as installed by symfony/demo. MIT; psr/simple-cache copyright PHP
 Framework Interoperability Group. Unofficial.
 

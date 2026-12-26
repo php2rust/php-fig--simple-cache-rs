@@ -18,8 +18,8 @@
 use std::error::Error;
 use std::sync;
 
-use php_value::Value;
-use php_value::date_interval::DateInterval;
+use php2rs_compatibility_tools::value::Value;
+use php2rs_compatibility_tools::value::date_interval::DateInterval;
 
 /// `Psr\SimpleCache\CacheInterface`.
 pub const CACHE_INTERFACE: &str = "Psr\\SimpleCache\\CacheInterface";
