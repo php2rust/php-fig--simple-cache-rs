@@ -1,8 +1,28 @@
-//! Port of psr/simple-cache (PSR-16): CacheInterface.php,
-//! CacheException.php and InvalidArgumentException.php.
+//! An unofficial Rust port of
+//! [psr/simple-cache](https://github.com/php-fig/simple-cache) 3.0.0: the PSR-16
+//! cache interface as a Rust trait.
+//!
+//! ```
+//! use php2rs_compatibility_tools::value::Value;
+//! use php2rs_php_fig_simple_cache::{CacheInterface, Throwable, Ttl};
+//!
+//! /// Works with every cache that has the PSR-16 interface.
+//! fn answer(cache: &dyn CacheInterface) -> Result<Value, Throwable> {
+//!     if cache.has(b"answer")? {
+//!         return cache.get(b"answer", Value::Null);
+//!     }
+//!     let answer = Value::from(42);
+//!     cache.set(b"answer", answer.clone(), Some(Ttl::Seconds(3600)))?;
+//!     Ok(answer)
+//! }
+//! ```
+//!
+//! The [list of differences from PHP][differences] is in the repository.
+//!
+//! [differences]: https://github.com/php2rust/php-fig--simple-cache-rs/blob/main/docs/differences.md
 //!
 //! A key is a PHP string (bytes); a cached value is any PHP value
-//! (`mixed`), a php-value [`Value`]. The two exception interfaces have no
+//! (`mixed`), a [`Value`]. The two exception interfaces have no
 //! methods beyond `\Throwable`'s: an error a cache returns is any shared
 //! Rust error, and an implementation reports which of the two interfaces
 //! it implements through [`CACHE_EXCEPTION`] and [`INVALID_ARGUMENT_EXCEPTION`]
